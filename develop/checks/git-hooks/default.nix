@@ -6,5 +6,6 @@ inputs.git-hooks.lib.${system}.run {
     nixfmt.enable = true;
     deadnix.enable = true;
     statix.enable = true;
+    typstyle.enable = true;
   };
 }
