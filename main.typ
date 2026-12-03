@@ -17,7 +17,7 @@
 #v(1.5em)
 
 = Introduction
-This is a reproducible Typst document powered by Nix flakes.
+This is an example Typst document.
 
 == Math
 Inline math: $E = m c^2$.
@@ -47,5 +47,5 @@ $ integral_a^b f(x) dif x = F(b) - F(a) $
     [$beta$], [1.2], [s],
     [$gamma$], [3.7], [kg],
   ),
-  caption: [A sample table.]
+  caption: [A sample table.],
 )
